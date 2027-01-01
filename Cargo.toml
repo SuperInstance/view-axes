@@ -1,0 +1,21 @@
+[package]
+name = "view-axes"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Record a slice view as named axes, with every unused axis held at a named fixed coordinate. A slice is not the tensor."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/view-axes"
+homepage = "https://github.com/SuperInstance/view-axes"
+keywords = ["tensor", "slice", "axis", "view"]
+categories = ["science", "data-structures"]
+
+[lib]
+name = "view_axes"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
